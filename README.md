@@ -11,6 +11,7 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=kaluabiyu-wq&color=512BD4&style=for-the-badge&label=PROFILE+VIEWS)
 [![GitHub followers](https://img.shields.io/github/followers/kaluabiyu-wq?label=Followers&style=for-the-badge&color=DD0031)](https://github.com/kaluabiyu-wq?tab=followers)
 [![Public Repos](https://img.shields.io/badge/dynamic/json?label=Public%20Repos&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fkaluabiyu-wq&color=512BD4&style=for-the-badge)](https://github.com/kaluabiyu-wq?tab=repositories)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-512BD4?style=for-the-badge&logo=vercel&logoColor=white)](https://kalu-icaiccz28-kaluabiyu-wq.vercel.app/)
 ![Open to Work](https://img.shields.io/badge/Open%20to%20Work-success?style=for-the-badge&logo=briefcase&logoColor=white)
 
 </div>
@@ -19,7 +20,7 @@
 
 # 👋 About Me
 
-I'm a junior fullstack developer from Addis Ababa. I build software end to end: a database schema I can defend, an API that decides exactly who can do what, and a UI that stays fast as data changes. My tools are .NET, Angular, and PostgreSQL, and I'm looking for my first fullstack role.
+I'm  fullstack developer from Addis Ababa. I build software end to end: a database schema I can defend, an API that decides exactly who can do what, and a UI that stays fast as data changes. My tools are .NET, Angular, and PostgreSQL, and I'm looking for my first fullstack role.
 
 - 🎓 BSc in Computer Science (2026)
 - 📚 Working with: C# 14 / .NET 10, TypeScript, ASP.NET Core 10, EF Core 10, PostgreSQL, Angular 22
@@ -175,6 +176,17 @@ Pick the channel that suits you and say hello.
       <b>Professional networking</b><br/>
       <sub>Connect, follow my progress, or message me</sub><br/>
       <a href="https://linkedin.com/in/kalu-abiyu"><sub>in/kalu-abiyu</sub></a>
+      <br/><br/>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <br/>
+      <a href="https://kalu-icaiccz28-kaluabiyu-wq.vercel.app/">
+        <img src="https://img.shields.io/badge/Portfolio-512BD4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+      </a>
+      <br/><br/>
+      <b>My work and background</b><br/>
+      <sub>See my projects and skills in one place</sub><br/>
+      <a href="https://kalu-icaiccz28-kaluabiyu-wq.vercel.app/"><sub>Visit my portfolio</sub></a>
       <br/><br/>
     </td>
   </tr>
