@@ -44,28 +44,17 @@ I'm a junior fullstack developer from Addis Ababa. I build software end to end: 
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <h3>🏗️ TMS &nbsp;·&nbsp; Training Management System</h3>
-      <i>Flagship project: a secure, layered API with a modern Angular client.</i>
+      <h3>🏗️ TMS</h3>
+      <i>Training Management System</i>
       <br/><br/>
-      <table>
-        <tr>
-          <td valign="top" width="50%">
-            <b>🧱 Architecture</b><br/>
-            <sub>Clean Architecture with CQRS and MediatR</sub>
-            <br/><br/>
-            <b>🔐 Security</b><br/>
-            <sub>JWT authentication, policy-based authorization, rate limiting</sub>
-          </td>
-          <td valign="top" width="50%">
-            <b>⚡ Real time</b><br/>
-            <sub>Live updates through SignalR</sub>
-            <br/><br/>
-            <b>🧪 Testing</b><br/>
-            <sub>xUnit on the API, Vitest and Playwright on the client</sub>
-          </td>
-        </tr>
-      </table>
-      <br/>
+      A platform for running a training institution: courses, students, and enrollments. A layered ASP.NET Core 10 API paired with an Angular 22 client.
+      <ul>
+        <li>Clean Architecture with CQRS and MediatR, plus API versioning</li>
+        <li>JWT authentication with refresh tokens, policy-based authorization, rate limiting, and security headers</li>
+        <li>Course and student management with an enrollment approval workflow</li>
+        <li>Real-time updates through SignalR</li>
+        <li>Tested with xUnit on the API and Vitest and Playwright on the client; API deployed on Render</li>
+      </ul>
       <img src="https://img.shields.io/badge/ASP.NET%20Core%2010-512BD4?style=flat-square" alt="ASP.NET Core 10"/>
       <img src="https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square" alt="EF Core"/>
       <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
@@ -82,11 +71,18 @@ I'm a junior fullstack developer from Addis Ababa. I build software end to end: 
       <h3>💊 PMAFS</h3>
       <i>Pharmacy Medicine Availability Finder</i>
       <br/><br/>
-      Helps people in Addis Ababa find which nearby pharmacies have a medicine in stock.
+      A location-aware platform that helps people in Addis Ababa find which nearby pharmacies have a medicine in stock.
       <ul>
-        <li>Built in parallel with TMS</li>
-        <li>Follows the same module structure</li>
+        <li>Search by medicine with sub-city and woreda location data</li>
+        <li>Inventory tracking with price history and reliability scoring</li>
+        <li>Separate areas for patients, pharmacies, pharmacy admins, and system admins</li>
+        <li>Pharmacy schedules, document review, and patient feedback</li>
+        <li>Live updates through SignalR</li>
       </ul>
+      <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square" alt="ASP.NET Core"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+      <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular"/>
+      <br/><br/>
       <a href="https://github.com/kaluabiyu-wq/PMFApi"><img src="https://img.shields.io/badge/API%20Repo-121011?style=for-the-badge&logo=github&logoColor=white" alt="PMAFS API repository"/></a>
       <a href="https://github.com/kaluabiyu-wq/Pmf-Clients-2"><img src="https://img.shields.io/badge/Client%20Repo-DD0031?style=for-the-badge&logo=github&logoColor=white" alt="PMAFS client repository"/></a>
       <br/><br/>
@@ -95,11 +91,12 @@ I'm a junior fullstack developer from Addis Ababa. I build software end to end: 
       <h3>🛒 Shop</h3>
       <i>Full-Stack Online Store</i>
       <br/><br/>
-      A complete store with a product API and a separate storefront.
+      A complete online store built as a separate API and storefront.
       <ul>
-        <li>ASP.NET Core 8 API</li>
+        <li>ASP.NET Core 8 REST API</li>
         <li>React 18 storefront built with Vite</li>
         <li>PostgreSQL database</li>
+        <li>Clear separation between the API and the client</li>
       </ul>
       <img src="https://img.shields.io/badge/ASP.NET%20Core%208-512BD4?style=flat-square" alt="ASP.NET Core 8"/>
       <img src="https://img.shields.io/badge/React%2018-20232a?style=flat-square&logo=react&logoColor=61DAFB" alt="React 18"/>
