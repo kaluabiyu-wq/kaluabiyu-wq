@@ -23,11 +23,6 @@ I'm a junior fullstack developer from Addis Ababa. I build software end to end: 
 
 - 🎓 BSc in Computer Science (2026)
 - 📚 Working with: C# 14 / .NET 10, TypeScript, ASP.NET Core 10, EF Core 10, PostgreSQL, Angular 22
-- 🏗️ Building **TMS**, a Training Management System: a layered ASP.NET Core 10 API with an Angular 22 client
-- 💊 Building **PMAFS**, a pharmacy medicine availability finder for Addis Ababa, as a parallel project that mirrors the TMS module structure
-- 🛒 Built **Shop**, a full-stack online store with an ASP.NET Core 8 API, a React 18 + Vite client, and PostgreSQL
-- 🏥 Built **Clinic**, an appointment and patient queue management system with an API and an Angular client
-- 📱 Built **Mini-Market**, a Flutter shopping app using Bloc state management, and keep exploring Flutter (Dart) on the mobile side
 - 🧱 Focused on clean architecture, secure APIs, and code that is easy to change
 - 📍 Addis Ababa, Ethiopia (UTC+3)
 
