@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:DD0031&height=200&section=header&text=Kalu%20Abiyu&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20Developer&descAlignY=58&descSize=18" width="100%" alt="Kalu Abiyu — Fullstack Developer"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=512BD4&center=true&vCenter=true&width=700&lines=Building+TMS+%E2%80%94+ASP.NET+Core+10+%2B+Angular+22;Clean+Architecture+%7C+CQRS+%2F+MediatR+%7C+SignalR;JWT+Auth+%7C+Policy-Based+Authorization+%7C+Rate+Limiting;Building+PMAFS+%E2%80%94+Pharmacy+Stock+Finder+for+Addis+Ababa;Shop+%E2%80%94+Full-Stack+Store+%7C+ASP.NET+Core+%2B+React+%2B+PostgreSQL;xUnit+%2B+Vitest+%2B+Playwright+Testing;Always+learning%2C+always+shipping." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=512BD4&center=true&vCenter=true&width=700&lines=Building+TMS+%E2%80%94+ASP.NET+Core+10+%2B+Angular+22;Clean+Architecture+%7C+CQRS+%2F+MediatR+%7C+SignalR;JWT+Auth+%7C+Policy-Based+Authorization+%7C+Rate+Limiting;Building+PMAFS+%E2%80%94+Pharmacy+Stock+Finder+for+Addis+Ababa;Shop+%E2%80%94+Full-Stack+Store+%7C+ASP.NET+Core+%2B+React+%2B+PostgreSQL;Clinic+%E2%80%94+Appointments+%26+Queue+Management;Mini-Market+%E2%80%94+Flutter+%2B+Bloc+Shopping+App;xUnit+%2B+Vitest+%2B+Playwright+Testing;Always+learning%2C+always+shipping." alt="Typing SVG" />
 </a>
 
 <br/>
@@ -26,7 +26,8 @@ I'm a junior fullstack developer from Addis Ababa. I build software end to end: 
 - 🏗️ Building **TMS**, a Training Management System: a layered ASP.NET Core 10 API with an Angular 22 client
 - 💊 Building **PMAFS**, a pharmacy medicine availability finder for Addis Ababa, as a parallel project that mirrors the TMS module structure
 - 🛒 Built **Shop**, a full-stack online store with an ASP.NET Core 8 API, a React 18 + Vite client, and PostgreSQL
-- 📱 Also exploring Flutter (Dart) and Bloc state management on the mobile side
+- 🏥 Built **Clinic**, an appointment and patient queue management system with an API and an Angular client
+- 📱 Built **Mini-Market**, a Flutter shopping app using Bloc state management, and keep exploring Flutter (Dart) on the mobile side
 - 🧱 Focused on clean architecture, secure APIs, and code that is easy to change
 - 📍 Addis Ababa, Ethiopia (UTC+3)
 
@@ -36,25 +37,113 @@ I'm a junior fullstack developer from Addis Ababa. I build software end to end: 
 
 <div align="center">
 
+<sub>Five projects across web and mobile. Each one links to its repositories.</sub>
+
+<br/><br/>
+
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h3>🏗️ TMS</h3>
-      <b>Training Management System</b><br/><br/>
-      A layered ASP.NET Core 10 API with an Angular 22 client. Clean Architecture with CQRS and MediatR, real-time updates through SignalR, JWT authentication, policy-based authorization, and rate limiting. Tested with xUnit, Vitest, and Playwright.<br/><br/>
-      <a href="https://github.com/kaluabiyu-wq/TmsApi"><b>API</b></a> · <a href="https://github.com/kaluabiyu-wq/tms-clients2"><b>Client</b></a>
+    <td colspan="2" valign="top">
+      <h3>🏗️ TMS &nbsp;·&nbsp; Training Management System</h3>
+      <i>Flagship project: a secure, layered API with a modern Angular client.</i>
+      <br/><br/>
+      <table>
+        <tr>
+          <td valign="top" width="50%">
+            <b>🧱 Architecture</b><br/>
+            <sub>Clean Architecture with CQRS and MediatR</sub>
+            <br/><br/>
+            <b>🔐 Security</b><br/>
+            <sub>JWT authentication, policy-based authorization, rate limiting</sub>
+          </td>
+          <td valign="top" width="50%">
+            <b>⚡ Real time</b><br/>
+            <sub>Live updates through SignalR</sub>
+            <br/><br/>
+            <b>🧪 Testing</b><br/>
+            <sub>xUnit on the API, Vitest and Playwright on the client</sub>
+          </td>
+        </tr>
+      </table>
+      <br/>
+      <img src="https://img.shields.io/badge/ASP.NET%20Core%2010-512BD4?style=flat-square" alt="ASP.NET Core 10"/>
+      <img src="https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square" alt="EF Core"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+      <img src="https://img.shields.io/badge/Angular%2022-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular 22"/>
+      <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+      <br/><br/>
+      <a href="https://github.com/kaluabiyu-wq/TmsApi"><img src="https://img.shields.io/badge/API%20Repo-121011?style=for-the-badge&logo=github&logoColor=white" alt="TMS API repository"/></a>
+      <a href="https://github.com/kaluabiyu-wq/tms-clients2"><img src="https://img.shields.io/badge/Client%20Repo-DD0031?style=for-the-badge&logo=github&logoColor=white" alt="TMS client repository"/></a>
+      <br/><br/>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>💊 PMAFS</h3>
-      <b>Pharmacy Medicine Availability Finder</b><br/><br/>
-      Helps people in Addis Ababa find which nearby pharmacies have a medicine in stock. Built in parallel with TMS and following the same module structure.<br/><br/>
-      <a href="https://github.com/kaluabiyu-wq/PMFApi"><b>API</b></a> · <a href="https://github.com/kaluabiyu-wq/Pmf-Clients-2"><b>Client</b></a>
+      <i>Pharmacy Medicine Availability Finder</i>
+      <br/><br/>
+      Helps people in Addis Ababa find which nearby pharmacies have a medicine in stock.
+      <ul>
+        <li>Built in parallel with TMS</li>
+        <li>Follows the same module structure</li>
+      </ul>
+      <a href="https://github.com/kaluabiyu-wq/PMFApi"><img src="https://img.shields.io/badge/API%20Repo-121011?style=for-the-badge&logo=github&logoColor=white" alt="PMAFS API repository"/></a>
+      <a href="https://github.com/kaluabiyu-wq/Pmf-Clients-2"><img src="https://img.shields.io/badge/Client%20Repo-DD0031?style=for-the-badge&logo=github&logoColor=white" alt="PMAFS client repository"/></a>
+      <br/><br/>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3>🛒 Shop</h3>
-      <b>Full-Stack Online Store</b><br/><br/>
-      An online store with an ASP.NET Core 8 API, a React 18 + Vite storefront, and a PostgreSQL database.<br/><br/><br/>
-      <a href="https://github.com/kaluabiyu-wq/Shop"><b>Repository</b></a>
+      <i>Full-Stack Online Store</i>
+      <br/><br/>
+      A complete store with a product API and a separate storefront.
+      <ul>
+        <li>ASP.NET Core 8 API</li>
+        <li>React 18 storefront built with Vite</li>
+        <li>PostgreSQL database</li>
+      </ul>
+      <img src="https://img.shields.io/badge/ASP.NET%20Core%208-512BD4?style=flat-square" alt="ASP.NET Core 8"/>
+      <img src="https://img.shields.io/badge/React%2018-20232a?style=flat-square&logo=react&logoColor=61DAFB" alt="React 18"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+      <br/><br/>
+      <a href="https://github.com/kaluabiyu-wq/Shop"><img src="https://img.shields.io/badge/Repository-121011?style=for-the-badge&logo=github&logoColor=white" alt="Shop repository"/></a>
+      <br/><br/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏥 Clinic</h3>
+      <i>Appointment &amp; Queue Management</i>
+      <br/><br/>
+      A web system that keeps a small clinic's day organized.
+      <ul>
+        <li>Patient registration and provider schedules</li>
+        <li>Book, cancel, and reschedule appointments</li>
+        <li>Queue numbers with live queue status</li>
+        <li>Reports on daily visits and waiting times</li>
+      </ul>
+      <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular"/>
+      <br/><br/>
+      <a href="https://github.com/kaluabiyu-wq/Clinic-Api"><img src="https://img.shields.io/badge/API%20Repo-121011?style=for-the-badge&logo=github&logoColor=white" alt="Clinic API repository"/></a>
+      <a href="https://github.com/kaluabiyu-wq/Clinic-Client"><img src="https://img.shields.io/badge/Client%20Repo-DD0031?style=for-the-badge&logo=github&logoColor=white" alt="Clinic client repository"/></a>
+      <br/><br/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📱 Mini-Market</h3>
+      <i>Flutter Shopping App</i>
+      <br/><br/>
+      A mobile shopping app with clean state management.
+      <ul>
+        <li>Bloc for product and cart state</li>
+        <li>go_router navigation</li>
+        <li>Category browsing</li>
+        <li>Product data loaded from a REST API</li>
+      </ul>
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/>
+      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"/>
+      <img src="https://img.shields.io/badge/Bloc-02569B?style=flat-square" alt="Bloc"/>
+      <br/><br/>
+      <a href="https://github.com/kaluabiyu-wq/Mini-Market"><img src="https://img.shields.io/badge/Repository-121011?style=for-the-badge&logo=github&logoColor=white" alt="Mini-Market repository"/></a>
+      <br/><br/>
     </td>
   </tr>
 </table>
