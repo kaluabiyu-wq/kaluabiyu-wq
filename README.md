@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:DD0031&height=200&section=header&text=Kalu%20Abiyu&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20Developer&descAlignY=58&descSize=18" width="100%" alt="Kalu Abiyu — Fullstack Developer"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=512BD4&center=true&vCenter=true&width=700&lines=Building+TMS+%E2%80%94+ASP.NET+Core+10+%2B+Angular+22;Clean+Architecture+%7C+CQRS+%2F+MediatR+%7C+SignalR;JWT+Auth+%7C+Policy-Based+Authorization+%7C+Rate+Limiting;Building+PMAFS+%E2%80%94+Pharmacy+Stock+Finder+for+Addis+Ababa;xUnit+%2B+Vitest+%2B+Playwright+Testing;Always+learning%2C+always+shipping." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=512BD4&center=true&vCenter=true&width=700&lines=Building+TMS+%E2%80%94+ASP.NET+Core+10+%2B+Angular+22;Clean+Architecture+%7C+CQRS+%2F+MediatR+%7C+SignalR;JWT+Auth+%7C+Policy-Based+Authorization+%7C+Rate+Limiting;Building+PMAFS+%E2%80%94+Pharmacy+Stock+Finder+for+Addis+Ababa;Shop+%E2%80%94+Full-Stack+Store+%7C+ASP.NET+Core+%2B+React+%2B+PostgreSQL;xUnit+%2B+Vitest+%2B+Playwright+Testing;Always+learning%2C+always+shipping." alt="Typing SVG" />
 </a>
 
 <br/>
@@ -19,21 +19,55 @@
 
 # 👋 About Me
 
-I'm a fullstack developer from Addis Ababa. I build software end to end: a database schema I can defend, an API that decides exactly who can do what, and a UI that stays fast as data changes. My tools are .NET, Angular, and PostgreSQL.
+I'm a junior fullstack developer from Addis Ababa. I build software end to end: a database schema I can defend, an API that decides exactly who can do what, and a UI that stays fast as data changes. My tools are .NET, Angular, and PostgreSQL, and I'm looking for my first fullstack role.
 
 - 🎓 BSc in Computer Science (2026)
-- 📚 Currently working: C# 14 / .NET 10, TypeScript, ASP.NET Core 10, EF Core 10, PostgreSQL, Angular 22
-- 🏗️ Building **TMS**, a Training Management System: a layered ASP.NET Core 10 API with an Angular 22 client.
+- 📚 Working with: C# 14 / .NET 10, TypeScript, ASP.NET Core 10, EF Core 10, PostgreSQL, Angular 22
+- 🏗️ Building **TMS**, a Training Management System: a layered ASP.NET Core 10 API with an Angular 22 client
 - 💊 Building **PMAFS**, a pharmacy medicine availability finder for Addis Ababa, as a parallel project that mirrors the TMS module structure
+- 🛒 Built **Shop**, a full-stack online store with an ASP.NET Core 8 API, a React 18 + Vite client, and PostgreSQL
 - 📱 Also exploring Flutter (Dart) and Bloc state management on the mobile side
 - 🧱 Focused on clean architecture, secure APIs, and code that is easy to change
 - 📍 Addis Ababa, Ethiopia (UTC+3)
+
+---
+
+# 🚀 Featured Projects
+
+<div align="center">
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🏗️ TMS</h3>
+      <b>Training Management System</b><br/><br/>
+      A layered ASP.NET Core 10 API with an Angular 22 client. Clean Architecture with CQRS and MediatR, real-time updates through SignalR, JWT authentication, policy-based authorization, and rate limiting. Tested with xUnit, Vitest, and Playwright.<br/><br/>
+      <a href="https://github.com/kaluabiyu-wq/TmsApi"><b>API</b></a> · <a href="https://github.com/kaluabiyu-wq/tms-clients2"><b>Client</b></a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>💊 PMAFS</h3>
+      <b>Pharmacy Medicine Availability Finder</b><br/><br/>
+      Helps people in Addis Ababa find which nearby pharmacies have a medicine in stock. Built in parallel with TMS and following the same module structure.<br/><br/>
+      <a href="https://github.com/kaluabiyu-wq/PMFApi"><b>API</b></a> · <a href="https://github.com/kaluabiyu-wq/Pmf-Clients-2"><b>Client</b></a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🛒 Shop</h3>
+      <b>Full-Stack Online Store</b><br/><br/>
+      An online store with an ASP.NET Core 8 API, a React 18 + Vite storefront, and a PostgreSQL database.<br/><br/><br/>
+      <a href="https://github.com/kaluabiyu-wq/Shop"><b>Repository</b></a>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
 
 ## 📬 Contact Me
 
 <div align="center">
 
-**Open to fullstack roles , and always glad to talk code.**<br/>
+**Open to fullstack roles, and always glad to talk code.**<br/>
 Pick the channel that suits you and say hello.
 
 <br/>
@@ -131,14 +165,12 @@ Pick the channel that suits you and say hello.
 
 ---
 
-
 # 📊 GitHub Stats
 <div align="center">
 
 ![](https://github-readme-stats.shion.dev/api?username=kaluabiyu-wq&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=kaluabiyu-wq&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)<br/>
 ![](https://streak-stats.demolab.com/?user=kaluabiyu-wq&theme=tokyonight&hide_border=true)<br/>
-
 
 </div>
 
